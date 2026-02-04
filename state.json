@@ -1,0 +1,26 @@
+{
+  "companyName": "DealPulse",
+  "pitch": "Real-time M&A signals for SMBs — spot acquisition targets, track market movements, and close deals without enterprise-grade pricing.",
+  "createdAt": "2026-02-04T20:54:00Z",
+  "updatedAt": "2026-02-04T20:56:00Z",
+  "steps": {
+    "landing-page": {
+      "status": "completed",
+      "completedAt": "2026-02-04T20:56:00Z",
+      "websiteUrl": "https://dealpulse-54zewen9z-andrinnns-projects.vercel.app",
+      "githubUrl": "https://github.com/clandrincl-beep/dealpulse"
+    },
+    "find-prospects": {
+      "status": "pending"
+    },
+    "find-emails": {
+      "status": "pending"
+    },
+    "generate-copy": {
+      "status": "pending"
+    },
+    "email-campaign": {
+      "status": "pending"
+    }
+  }
+}
